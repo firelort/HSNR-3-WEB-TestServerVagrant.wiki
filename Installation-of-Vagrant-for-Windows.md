@@ -1,4 +1,3 @@
-# Installation of Vagrant for Windows
 1. Please install Vagrant from https://www.vagrantup.com/downloads.html
 2. Choose your VM provider.
     1. VirtualBox (free): https://www.virtualbox.org/wiki/Downloads
