@@ -1,4 +1,3 @@
-# Clone from GitHub
 1. Get git.
     1. Linux: If you haven't installed git yet, please install it with sudo apt-get install git.
     2. Windows: Please install the git comamnd line from https://git-scm.com/downloads.
